@@ -35,3 +35,10 @@ I performed three validation checks:
 ## Outcome
 
 Successfully implemented and tested a custom Azure Policy that enforces CostCentre tagging within the NovaTech project.
+
+
+## Evidence: Azure Policy Compliance
+
+The screenshot below shows the Storage Account successfully evaluated as compliant with the CostCentre tagging policy.
+
+![Storage Account Compliance](screenshots/storage-account-compliance.png)
