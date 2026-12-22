@@ -57,5 +57,5 @@ Successfully explored Azure RBAC, its built-in roles, scope hierarchy, inherited
 
 The screenshot below shows the Storage Account successfully evaluated as compliant with the CostCentre tagging policy.
 
-![Azure Role-Based Access Control (RBAC)](screenshot/role-assignment.png)
+![Azure Role-Based Access Control (RBAC)](screenshots/role-assignment.png)
 
