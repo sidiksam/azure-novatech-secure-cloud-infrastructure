@@ -52,3 +52,10 @@ I did not submit a new role assignment because my existing subscription-level Ow
 ## Outcome
 
 Successfully explored Azure RBAC, its built-in roles, scope hierarchy, inherited permissions, and the role assignment workflow through the Azure Portal.
+
+## Evidence: Azure Role-Based Access Control (RBAC)
+
+The screenshot below shows the Storage Account successfully evaluated as compliant with the CostCentre tagging policy.
+
+![Azure Role-Based Access Control (RBAC)](screenshots/Role assignment.png)
+
