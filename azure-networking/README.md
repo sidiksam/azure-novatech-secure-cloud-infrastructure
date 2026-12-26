@@ -73,3 +73,9 @@ An initial NSG deployment without the required tags was denied by Azure Policy. 
 
 - Created and configured an Azure Virtual Network.
 - Defined separate address
+
+## Evidence: Virtual Network
+
+The following screenshots provide visual evidence of the Azure networking configuration implemented in this project.
+
+![Virtual Network](screenshots/virtual-network-overview.png)
