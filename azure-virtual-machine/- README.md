@@ -70,31 +70,31 @@ The default Nginx welcome page loaded successfully, confirming external HTTP con
 
 ### VM Deployment
 
-![VM Deployment Success](vm-deployment-success.png)
+![VM Deployment Success](screenshots/vm-deployment-success.png)
 
 ### VM Overview
 
-![VM Overview](vm-overview.png)
+![VM Overview](screenshots/vm-overview.png)
 
 ### Network Configuration
 
-![VM Network Configuration](vm-network-configuration.png)
+![VM Network Configuration](screenshots/vm-network-configuration.png)
 
 ### VM Configuration
 
-![VM Configuration](vm-configuration.png)
+![VM Configuration](screenshots/vm-configuration.png)
 
 ### Nginx Installation
 
-![Nginx Installation](nginx-installation.png)
+![Nginx Installation](screenshots/nginx-installation.png)
 
 ### Nginx Service Status
 
-![Nginx Service Status](nginx-service-status.png)
+![Nginx Service Status](screenshots/nginx-service-status.png)
 
 ### Nginx Welcome Page
 
-![Nginx Welcome Page](nginx-webpage.png)
+![Nginx Welcome Page](screenshots/nginx-webpage.png)
 
 ## Security Considerations
 
