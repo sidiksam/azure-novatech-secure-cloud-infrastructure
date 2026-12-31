@@ -17,7 +17,7 @@ Used Azure Cost Analysis to review spending for the selected billing period.
 
 The observed cost included resources from another resource group that I had created separately.
 
-![Azure Cost Analysis](cost-analysis-overview.png)
+![Azure Cost Analysis](screenshots/cost-analysis-overview.png)
 
 ## 2. Azure Budget Configuration
 
@@ -38,9 +38,9 @@ Created a monthly budget at the subscription scope to monitor expenditure across
 | 80% | $56 |
 | 100% | $70 |
 
-Email notifications were configured for the budget thresholds.
+Configured email notifications for the budget thresholds.
 
-![Azure Budget Configuration](azure-budget-configuration.png)
+![Azure Budget Configuration](screenshots/azure-budget-configuration.png)
 
 ## 3. Cost Recommendations
 
@@ -50,7 +50,7 @@ Reserved Instances can reduce eligible virtual machine compute costs in exchange
 
 I did not purchase a reservation because this project is primarily for learning and practical experimentation, where flexibility is important.
 
-![VM Reserved Instance Recommendation](vm-reserved-instance-recommendation.png)
+![VM Reserved Instance Recommendation](screenshots/vm-reserved-instance-recommendation.png)
 
 ## 4. Key Learnings
 
