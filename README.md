@@ -119,4 +119,31 @@ Abu Bakarr Samura
 
 Cloud Engineering Learner | Azure | Linux | Networking | DevOps
 
+## Lessons Learned and Future Improvements
+
+### Lessons Learned
+
+Building this project strengthened my practical understanding of Microsoft Azure and cloud infrastructure management.
+
+Some of my key lessons include:
+
+- The importance of applying governance policies consistently across cloud resources.
+- How network security rules control access to cloud workloads.
+- The relationship between virtual machines, virtual networks and network security groups.
+- How monitoring and alerts support infrastructure management.
+- Why cloud costs must be monitored throughout the resource lifecycle.
+- The importance of documenting technical work clearly and maintaining version control.
+
+### Future Improvements
+
+I plan to extend this project by exploring:
+
+- Infrastructure automation using Terraform.
+- More advanced Azure Monitor dashboards and alerting.
+- Improved network security and private connectivity.
+- Automated deployment and configuration management.
+- Further cloud security and cost optimisation practices.
+
+These improvements represent future learning objectives and are not presented as completed implementations.
+
 This repository documents my practical learning journey in cloud infrastructure and my continued development towards a career in Cloud Engineering.
