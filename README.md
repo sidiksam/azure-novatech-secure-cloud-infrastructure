@@ -37,6 +37,35 @@ This project is part of my ongoing journey towards becoming a Cloud Engineer and
 
 ## Project Structure
 
+
+## Cloud Architecture
+
+The following diagram provides a logical overview of the Azure infrastructure deployed during this project.
+
+```mermaid
+flowchart TD
+    A["Microsoft Azure Subscription"]
+    B["Resource Group: rg-novatech-cloud-lab"]
+
+    A --> B
+
+    B --> C["Azure Policy"]
+    B --> D["Azure RBAC"]
+    B --> E["Virtual Network: Spain Central"]
+    B --> F["Azure Blob Storage"]
+    
+    E --> G["Subnet: subnet-web"]
+    G --> H["Network Security Group"]
+    G --> I["Ubuntu VM: vm-novatech-web-001"]
+    I --> J["Nginx Web Server"]
+
+    K["Azure Monitor"] --> I
+    L["Cost Management and Budget"] --> A
+
+    C -. "Governance" .-> B
+    D -. "Access Control" .-> B
+```
+
 | Directory | Description |
 |---|---|
 | `azure-policy/` | Azure Policy definitions and compliance |
